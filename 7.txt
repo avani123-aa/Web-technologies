@@ -1,0 +1,11 @@
+<!DOCTYPE html><!declaration>
+<html> <!parentelement>
+    <head>
+        <title> flight </title>
+    </head>  <!providemetadata>
+    <body>  <!describe>
+        <h1>
+            Namaste Avani!
+        </h1>
+    </body>
+</html>  

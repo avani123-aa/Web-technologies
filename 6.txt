@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mobile</title>
+    </head>
+    <body>
+        <h1>
+            Namaste Avani!
+        </h1>
+    </body>
+</html>  
